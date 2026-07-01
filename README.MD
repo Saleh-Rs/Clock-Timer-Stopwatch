@@ -42,5 +42,12 @@ A modern desktop application built with Python and Tkinter that combines three e
 python main.py
 ```
 
+# Preview 
+
+<p align="center">
+<img src="images/preview.png"width="600">
+</p>
+
+
 ## Author 
 Developed by Saleh Rs
